@@ -117,37 +117,34 @@ List of all accessible easings is displayed below:
 
 | Easing function  | EasingType   | Preview |
 |------------------|--------------|---------|
-| linear           | linear       |         |
-| easeIn           | defaultIn    |         |
-| easeOut          | defaultOut   |         |
-| easeInEaseOut    | defaultInOut |         |
-| easeInSine       | inSine       |         |
-| easeOutSine      | outSine      |         |
-| easeInOutSine    | inOutSine    |         |
-| easeInQuad       | inQuad       |         |
-| easeOutQuad      | outQuad      |         |
-| easeInOutQuad    | inOutQuad    |         |
-| easeInCubic      | inCubic      |         |
-| easeOutCubic     | outCubic     |         |
-| easeInOutCubic   | inOutCubic   |         |
-| easeInQuart      | inQuart      |         |
-| easeOutQuart     | outQuart     |         |
-| easeInOutQuart   | inOutQuart   |         |
-| easeInQuint      | inQuint      |         |
-| easeOutQuint     | outQuint     |         |
-| easeInOutQuint   | inOutQuint   |         |
-| easeInExpo       | inExpo       |         |
-| easeOutExpo      | outExpo      |         |
-| easeInOutExpo    | inOutExpo    |         |
-| easeInCirc       | inCirc       |         |
-| easeOutCirc      | outCirc      |         |
-| easeInOutCirc    | inOutCirc    |         |
-| easeInBack       | inBack       |         |
-| easeOutBack      | outBack      |         |
-| easeInOutBack    | inOutBack    |         |
-| easeInElastic    | inElastic    |         |
-| easeOutElastic   | outElastic   |         |
-| easeInOutElastic | inOutElastic |         |
+| linear           | linear       |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/linear.gif" width="100"/>|
+| easeIn           | defaultIn    |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/easeIn.gif" width="100"/>|
+| easeOut          | defaultOut   |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/easeOut.gif" width="100"/>|
+| easeInEaseOut    | defaultInOut |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/easeInOut.gif" width="100"/>|
+| easeInSine       | inSine       |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inSine.gif" width="100"/>|
+| easeOutSine      | outSine      |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/outSine.gif" width="100"/>|
+| easeInOutSine    | inOutSine    |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inOutSine.gif" width="100"/>|
+| easeInQuad       | inQuad       |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inQuad.gif" width="100"/>|
+| easeOutQuad      | outQuad      |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/outQuad.gif" width="100"/>|
+| easeInOutQuad    | inOutQuad    |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inOutQuad.gif" width="100"/>|
+| easeInCubic      | inCubic      |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inCubic.gif" width="100"/>|
+| easeOutCubic     | outCubic     |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/outCubic.gif" width="100"/>|
+| easeInOutCubic   | inOutCubic   |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inOutCubic.gif" width="100"/>|
+| easeInQuart      | inQuart      |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inQuart.gif" width="100"/>|
+| easeOutQuart     | outQuart     |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/outQuart.gif" width="100"/>|
+| easeInOutQuart   | inOutQuart   |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inOutQuart.gif" width="100"/>|
+| easeInQuint      | inQuint      |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inQuint.gif" width="100"/>|
+| easeOutQuint     | outQuint     |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/outQuint.gif" width="100"/>|
+| easeInOutQuint   | inOutQuint   |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inOutQuint.gif" width="100"/>|
+| easeInExpo       | inExpo       |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inExpo.gif" width="100"/>|
+| easeOutExpo      | outExpo      |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/outExpo.gif" width="100"/>|
+| easeInOutExpo    | inOutExpo    |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inOutExpo.gif" width="100"/>|
+| easeInCirc       | inCirc       |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inCirc.gif" width="100"/>|
+| easeOutCirc      | outCirc      |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/outCirc.gif" width="100"/>|
+| easeInOutCirc    | inOutCirc    |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inOutCirc.gif" width="100"/>|
+| easeInBack       | inBack       |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inBack.gif" width="100"/>|
+| easeOutBack      | outBack      |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/outBack.gif" width="100"/>|
+| easeInOutBack    | inOutBack    |<img src="https://github.com/vkondrashkov/lotus/blob/develop/Example/Assets/inOutBack.gif" width="100"/>|
 
 If you haven't found your favorite easing -- it's not a problem! You can use `.custom(CAMediaTimingFunction)` type to set up your own timing function:
 ```Swift
